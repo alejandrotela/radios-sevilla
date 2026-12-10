@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Radios deportivas Sevilla</title>
+<title>castaycorajesvq</title>
 <meta name="theme-color" content="#14110f">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Radios SVQ">
+<meta name="apple-mobile-web-app-title" content="castaycorajesvq">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="icon-180.png">
-<link rel="icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<link rel="icon" type="image/png" sizes="180x180" href="icon-180.png">
 <link rel="manifest" href="manifest.json">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -52,7 +53,7 @@ h1{font-size:clamp(32px,8vw,46px);text-wrap:balance}
 </head>
 <body>
 <div class="wrap">
-  <h1>Radios deportivas de Sevilla</h1>
+  <h1>castaycorajesvq</h1>
   <p class="sub">Toca una emisora. Suena aquí mismo y sigue sonando con el móvil bloqueado.</p>
   <div class="dial" id="dial" aria-hidden="true"><svg id="scale"></svg><div class="needle" id="needle"></div></div>
   <main class="list" id="list"></main>
@@ -125,7 +126,7 @@ function pick(id){
 function pause(){want=false;sw=false;au.pause();stopHls();au.removeAttribute('src');au.load();st('En pausa');ui()}
 function setMeta(s){
  if(!('mediaSession' in navigator))return;
- navigator.mediaSession.metadata=new MediaMetadata({title:s.alt?s.alt[idx]:s.name,artist:'En directo · '+s.note,album:'Radios deportivas de Sevilla',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]});
+ navigator.mediaSession.metadata=new MediaMetadata({title:s.alt?s.alt[idx]:s.name,artist:'En directo · '+s.note,album:'castaycorajesvq',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]});
  navigator.mediaSession.setActionHandler('play',()=>start());
  navigator.mediaSession.setActionHandler('pause',()=>pause());
  try{navigator.mediaSession.setActionHandler('stop',()=>pause())}catch(e){}
